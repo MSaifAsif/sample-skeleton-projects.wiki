@@ -3,7 +3,7 @@
 
 **WebServices**
 * [Axis2 Webservices](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/AxisWebserviceHelloWorld)
-* [JBOSS Rest easy Webservices](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/RESTEasy)
+* [JBOSS RESTEasy Webservices](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/RESTEasy)
 
 **MVC**
 * [Java Server Faces (JSF)](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JSFHelloWorld)
