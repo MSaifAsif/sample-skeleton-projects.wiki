@@ -1,1 +1,18 @@
 [Project Homepage](https://github.com/MSaifAsif/sample-skeleton-projects)
+
+
+**WebServices**
+* [Axis2 Webservices](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/AxisWebserviceHelloWorld)
+* [JBOSS Rest easy Webservices](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/RESTEasy)
+
+**MVC**
+* [Java Server Faces (JSF)](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JSFHelloWorld)
+* [Play MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/PlayHelloWorld)
+* [Struts2 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Struts2HelloWorld)
+* [Struts1 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/StrutsHelloWorld)
+
+**Utilitites**
+* [Logging using Log4j](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Log4j)
+* [Jacoco Coverage](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/UnitTestsCodeCoverage)
+
+[Readme](https://github.com/MSaifAsif/sample-skeleton-projects/blob/master/README.md)
