@@ -11,6 +11,10 @@
 * [Struts2 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Struts2HelloWorld)
 * [Struts1 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/StrutsHelloWorld)
 
+**Client/Server Architecture**
+* [EJBs](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/EJBHelloWorld)
+
+
 **Utilitites**
 * [Logging using Log4j](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Log4j)
 * [Jacoco Coverage](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/UnitTestsCodeCoverage)
