@@ -14,6 +14,8 @@
 **Client/Server Architecture**
 * [EJBs](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/EJBHelloWorld)
 
+**ORM frameworks**
+* [Hibernate ORM](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JPA)
 
 **Utilitites**
 * [Logging using Log4j](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Log4j)
