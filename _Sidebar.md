@@ -20,5 +20,6 @@
 **Utilitites**
 * [Logging using Log4j](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Log4j)
 * [Jacoco Coverage](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/UnitTestsCodeCoverage)
+* [Jsoup HTML parser](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JsoupHelloWorld)
 
 [Readme](https://github.com/MSaifAsif/sample-skeleton-projects/blob/master/README.md)
