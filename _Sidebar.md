@@ -11,6 +11,7 @@
 * [Play MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/PlayHelloWorld)
 * [Struts2 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Struts2HelloWorld)
 * [Struts1 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/StrutsHelloWorld)
+* [Raw Servlet/JSP](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Servlet30HelloWorld)
 
 **Client/Server Architecture**
 * [EJBs](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/EJBHelloWorld)
