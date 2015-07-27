@@ -24,4 +24,11 @@
 * [Jacoco Coverage](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/UnitTestsCodeCoverage)
 * [Jsoup HTML parser](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JsoupHelloWorld)
 
+**Programming models**
+* [MapReduce](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/MapReduceHelloWorld)
+
+**Portable web modules**
+* [Applets](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/AppletHelloWorld)
+
+
 [Readme](https://github.com/MSaifAsif/sample-skeleton-projects/blob/master/README.md)
