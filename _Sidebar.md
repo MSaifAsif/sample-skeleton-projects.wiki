@@ -12,6 +12,7 @@
 * [Struts2 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Struts2HelloWorld)
 * [Struts1 MVC](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/StrutsHelloWorld)
 * [Raw Servlet/JSP](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/Servlet30HelloWorld)
+* [Spring Boot](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/SpringBootHelloWorld)
 
 **Client/Server Architecture**
 * [EJBs](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/EJBHelloWorld)
