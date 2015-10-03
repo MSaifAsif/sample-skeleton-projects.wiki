@@ -25,6 +25,7 @@
 * [Jacoco Coverage](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/UnitTestsCodeCoverage)
 * [Jsoup HTML parser](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JsoupHelloWorld)
 * [MongoDB Client](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/MongoDbHelloWorld)
+* [Javalite](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/JavaLiteHelloWorld)
 
 **Programming models**
 * [MapReduce](https://github.com/MSaifAsif/sample-skeleton-projects/tree/master/MapReduceHelloWorld)
