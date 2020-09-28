@@ -1,4 +1,4 @@
-## Welcome to the sample-skeleton-projects wiki!
+## Welcome to the sample-skeleton-projects wiki! <outdated wiki will be updated soon>
 
 Tired of setting up the framework your project? Do you forget where to put configurations? Confused what libraries are required to get the framework up and running? Sample-skeleton-projects is all about _saving time_. 
 
